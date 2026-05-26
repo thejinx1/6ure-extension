@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>6ure Extension Base</title>
+    <link rel="stylesheet" href="./src/css/styles.css">
+  </head>
+  <body>
+    <main class="panel-shell">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">After Effects CEP</p>
+          <h1>6ure Extension Base</h1>
+        </div>
+        <span id="connectionBadge" class="badge">Hazir</span>
+      </header>
+
+      <section class="panel-block status-grid" aria-label="Status">
+        <div>
+          <span class="label">AE</span>
+          <strong id="appVersion">Bekleniyor</strong>
+        </div>
+        <div>
+          <span class="label">Proje</span>
+          <strong id="projectName">Bekleniyor</strong>
+        </div>
+        <div>
+          <span class="label">Aktif comp</span>
+          <strong id="activeComp">Yok</strong>
+        </div>
+        <div>
+          <span class="label">Layer</span>
+          <strong id="layerCount">-</strong>
+        </div>
+      </section>
+
+      <section class="panel-block action-stack" aria-label="Actions">
+        <button id="pingButton" type="button" class="button primary">AE baglantisini test et</button>
+        <button id="compButton" type="button" class="button">Aktif comp bilgisini al</button>
+        <button id="placeholderButton" type="button" class="button">Ornek comp olustur</button>
+      </section>
+
+      <section class="panel-block log-block" aria-label="Log">
+        <div class="log-header">
+          <span class="label">Log</span>
+          <button id="clearLogButton" type="button" class="ghost-button">Temizle</button>
+        </div>
+        <pre id="logOutput">Panel basladi.</pre>
+      </section>
+    </main>
+
+    <script src="./src/js/cep.js"></script>
+    <script src="./src/js/bridge.js"></script>
+    <script src="./src/js/app.js"></script>
+  </body>
+</html>

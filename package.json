@@ -1,0 +1,12 @@
+{
+  "name": "sixure-after-effects-extension-base",
+  "version": "0.1.0",
+  "private": true,
+  "description": "CEP panel base for Adobe After Effects.",
+  "scripts": {
+    "debug:win": "powershell -NoProfile -ExecutionPolicy Bypass -File ./scripts/enable-debug-mode.ps1",
+    "install:win": "powershell -NoProfile -ExecutionPolicy Bypass -File ./scripts/install-dev.ps1",
+    "package:zip": "powershell -NoProfile -ExecutionPolicy Bypass -File ./scripts/package-zip.ps1",
+    "package:release": "powershell -NoProfile -ExecutionPolicy Bypass -File ./scripts/package-release.ps1"
+  }
+}
